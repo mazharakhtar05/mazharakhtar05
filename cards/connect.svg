@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="62" viewBox="0 0 840 62" fill="none">
+  
+    <style>
+      .serif { font-family: Georgia, 'Times New Roman', serif; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+      
+      
+      @media (prefers-reduced-motion: reduce) {
+        *, *::before, *::after {
+          animation: none !important;
+          transition: none !important;
+          opacity: 1 !important;
+          transform: none !important;
+        }
+      }
+    
+      
+    </style>
+    
+  <rect x="1" y="1" width="838" height="60" rx="14" fill="#FAF8F5" stroke="#E5E0D8" stroke-width="1.5" />
+  <text x="28" y="36" class="mono" font-size="11.5" font-weight="700" fill="#6B6963">CONNECT</text>
+  <rect x="112" y="17" width="196" height="28" rx="14" fill="#FFFFFF" stroke="#E5E0D8" />
+  <circle cx="128" cy="31" r="4" fill="#2563EB" />
+  <text x="140" y="35" class="mono" font-size="11" font-weight="600" fill="#141413">in/mazharakhtaransari</text>
+  <rect x="320" y="17" width="236" height="28" rx="14" fill="#FFFFFF" stroke="#E5E0D8" />
+  <circle cx="336" cy="31" r="4" fill="#DC2626" />
+  <text x="348" y="35" class="mono" font-size="11" font-weight="600" fill="#141413">mazharakhtar679@gmail.com</text>
+  <text x="812" y="35" text-anchor="end" class="mono" font-size="11" font-weight="600" fill="#D97706">Open to ML &amp; Data Roles →</text>
+</svg>

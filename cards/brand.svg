@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="270" height="170" viewBox="0 0 270 170" fill="none">
+  
+    <style>
+      .serif { font-family: Georgia, 'Times New Roman', serif; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+      
+      @keyframes swingTile {
+        0% { opacity: 0; transform: translateY(22px) rotate(-2.5deg); }
+        70% { opacity: 1; transform: translateY(-4px) rotate(0.6deg); }
+        100% { opacity: 1; transform: translateY(0) rotate(0deg); }
+      }
+      @keyframes ringPulse {
+        0%, 100% { transform: scale(1); opacity: 0.7; }
+        50% { transform: scale(1.4); opacity: 0.15; }
+      }
+      @keyframes nudgeArrow {
+        0%, 100% { transform: translateX(0); }
+        50% { transform: translateX(4px); }
+      }
+      .tile { opacity: 0; transform-box: fill-box; transform-origin: center; animation: swingTile 0.65s cubic-bezier(.2,.8,.2,1) 1350ms forwards; }
+      .ring { transform-box: fill-box; transform-origin: center; animation: ringPulse 2.8s ease-in-out infinite; }
+      .arrow { animation: nudgeArrow 2s ease-in-out infinite; }
+    
+      
+      @media (prefers-reduced-motion: reduce) {
+        *, *::before, *::after {
+          animation: none !important;
+          transition: none !important;
+          opacity: 1 !important;
+          transform: none !important;
+        }
+      }
+    
+      
+    </style>
+    
+  <g class="tile">
+    <rect x="1" y="1" width="268" height="168" rx="16" fill="#FFFFFF" stroke="#E5E0D8" stroke-width="1.5" />
+    <rect x="1" y="1" width="268" height="8" rx="4" fill="#DC2626" />
+    <rect x="24" y="26" width="88" height="24" rx="12" fill="#FEE2E2" />
+    <text x="68" y="42" text-anchor="middle" class="mono" font-size="11" font-weight="700" fill="#DC2626">STARS</text>
+    <circle cx="236" cy="38" r="9" stroke="#DC2626" stroke-width="1.5" class="ring" />
+    <circle cx="236" cy="38" r="3.5" fill="#DC2626" />
+    <text x="24" y="110" class="serif" font-size="46" font-weight="700" fill="#141413" visibility="hidden"><set attributeName="visibility" to="visible" begin="1.650s" dur="0.05s" />0</text><text x="24" y="110" class="serif" font-size="46" font-weight="700" fill="#141413" visibility="hidden"><set attributeName="visibility" to="visible" begin="1.692s" dur="0.05s" />0</text><text x="24" y="110" class="serif" font-size="46" font-weight="700" fill="#141413" visibility="hidden"><set attributeName="visibility" to="visible" begin="1.734s" dur="0.05s" />0</text><text x="24" y="110" class="serif" font-size="46" font-weight="700" fill="#141413" visibility="hidden"><set attributeName="visibility" to="visible" begin="1.776s" dur="0.05s" />1</text><text x="24" y="110" class="serif" font-size="46" font-weight="700" fill="#141413" visibility="hidden"><set attributeName="visibility" to="visible" begin="1.818s" dur="0.05s" />1</text><text x="24" y="110" class="serif" font-size="46" font-weight="700" fill="#141413" visibility="hidden"><set attributeName="visibility" to="visible" begin="1.860s" dur="0.05s" />1</text><text x="24" y="110" class="serif" font-size="46" font-weight="700" fill="#141413" visibility="hidden"><set attributeName="visibility" to="visible" begin="1.902s" dur="0.05s" />2</text><text x="24" y="110" class="serif" font-size="46" font-weight="700" fill="#141413" visibility="hidden"><set attributeName="visibility" to="visible" begin="1.944s" dur="0.05s" />2</text><text x="24" y="110" class="serif" font-size="46" font-weight="700" fill="#141413" visibility="hidden"><set attributeName="visibility" to="visible" begin="1.986s" dur="0.05s" />2</text><text x="24" y="110" class="serif" font-size="46" font-weight="700" fill="#141413" visibility="hidden"><set attributeName="visibility" to="visible" begin="2.028s" dur="0.05s" />2</text><text x="24" y="110" class="serif" font-size="46" font-weight="700" fill="#141413" visibility="hidden"><set attributeName="visibility" to="visible" begin="2.070s" dur="0.05s" />2</text><text x="24" y="110" class="serif" font-size="46" font-weight="700" fill="#141413" visibility="hidden"><set attributeName="visibility" to="visible" begin="2.112s" dur="0.05s" />3</text><text x="24" y="110" class="serif" font-size="46" font-weight="700" fill="#141413" visibility="hidden"><set attributeName="visibility" to="visible" begin="2.154s" dur="9999s" />3</text>
+    <text x="24" y="142" class="sans" font-size="13" fill="#6B6963">Stars earned</text>
+    <text x="236" y="142" text-anchor="end" class="sans arrow" font-size="16" font-weight="700" fill="#DC2626">&#8594;</text>
+  </g>
+</svg>

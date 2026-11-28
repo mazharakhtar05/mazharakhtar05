@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="270" height="170" viewBox="0 0 270 170" fill="none">
+  
+    <style>
+      .serif { font-family: Georgia, 'Times New Roman', serif; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+      
+      @keyframes swingTile {
+        0% { opacity: 0; transform: translateY(22px) rotate(-2.5deg); }
+        70% { opacity: 1; transform: translateY(-4px) rotate(0.6deg); }
+        100% { opacity: 1; transform: translateY(0) rotate(0deg); }
+      }
+      @keyframes ringPulse {
+        0%, 100% { transform: scale(1); opacity: 0.7; }
+        50% { transform: scale(1.4); opacity: 0.15; }
+      }
+      @keyframes nudgeArrow {
+        0%, 100% { transform: translateX(0); }
+        50% { transform: translateX(4px); }
+      }
+      .tile { opacity: 0; transform-box: fill-box; transform-origin: center; animation: swingTile 0.65s cubic-bezier(.2,.8,.2,1) 1200ms forwards; }
+      .ring { transform-box: fill-box; transform-origin: center; animation: ringPulse 2.8s ease-in-out infinite; }
+      .arrow { animation: nudgeArrow 2s ease-in-out infinite; }
+    
+      
+      @media (prefers-reduced-motion: reduce) {
+        *, *::before, *::after {
+          animation: none !important;
+          transition: none !important;
+          opacity: 1 !important;
+          transform: none !important;
+        }
+      }
+    
+      
+    </style>
+    
+  <g class="tile">
+    <rect x="1" y="1" width="268" height="168" rx="16" fill="#FFFFFF" stroke="#E5E0D8" stroke-width="1.5" />
+    <rect x="1" y="1" width="268" height="8" rx="4" fill="#2563EB" />
+    <rect x="24" y="26" width="88" height="24" rx="12" fill="#DBEAFE" />
+    <text x="68" y="42" text-anchor="middle" class="mono" font-size="11" font-weight="700" fill="#2563EB">REPOS</text>
+    <circle cx="236" cy="38" r="9" stroke="#2563EB" stroke-width="1.5" class="ring" />
+    <circle cx="236" cy="38" r="3.5" fill="#2563EB" />
+    <text x="24" y="110" class="serif" font-size="46" font-weight="700" fill="#141413" visibility="hidden"><set attributeName="visibility" to="visible" begin="1.500s" dur="0.05s" />0</text><text x="24" y="110" class="serif" font-size="46" font-weight="700" fill="#141413" visibility="hidden"><set attributeName="visibility" to="visible" begin="1.542s" dur="0.05s" />0</text><text x="24" y="110" class="serif" font-size="46" font-weight="700" fill="#141413" visibility="hidden"><set attributeName="visibility" to="visible" begin="1.584s" dur="0.05s" />1</text><text x="24" y="110" class="serif" font-size="46" font-weight="700" fill="#141413" visibility="hidden"><set attributeName="visibility" to="visible" begin="1.626s" dur="0.05s" />2</text><text x="24" y="110" class="serif" font-size="46" font-weight="700" fill="#141413" visibility="hidden"><set attributeName="visibility" to="visible" begin="1.668s" dur="0.05s" />2</text><text x="24" y="110" class="serif" font-size="46" font-weight="700" fill="#141413" visibility="hidden"><set attributeName="visibility" to="visible" begin="1.710s" dur="0.05s" />2</text><text x="24" y="110" class="serif" font-size="46" font-weight="700" fill="#141413" visibility="hidden"><set attributeName="visibility" to="visible" begin="1.752s" dur="0.05s" />3</text><text x="24" y="110" class="serif" font-size="46" font-weight="700" fill="#141413" visibility="hidden"><set attributeName="visibility" to="visible" begin="1.794s" dur="0.05s" />4</text><text x="24" y="110" class="serif" font-size="46" font-weight="700" fill="#141413" visibility="hidden"><set attributeName="visibility" to="visible" begin="1.836s" dur="0.05s" />4</text><text x="24" y="110" class="serif" font-size="46" font-weight="700" fill="#141413" visibility="hidden"><set attributeName="visibility" to="visible" begin="1.878s" dur="0.05s" />4</text><text x="24" y="110" class="serif" font-size="46" font-weight="700" fill="#141413" visibility="hidden"><set attributeName="visibility" to="visible" begin="1.920s" dur="0.05s" />5</text><text x="24" y="110" class="serif" font-size="46" font-weight="700" fill="#141413" visibility="hidden"><set attributeName="visibility" to="visible" begin="1.962s" dur="0.05s" />6</text><text x="24" y="110" class="serif" font-size="46" font-weight="700" fill="#141413" visibility="hidden"><set attributeName="visibility" to="visible" begin="2.004s" dur="9999s" />6</text>
+    <text x="24" y="142" class="sans" font-size="13" fill="#6B6963">Public repositories</text>
+    <text x="236" y="142" text-anchor="end" class="sans arrow" font-size="16" font-weight="700" fill="#2563EB">&#8594;</text>
+  </g>
+</svg>
