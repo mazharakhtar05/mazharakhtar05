@@ -35,12 +35,12 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/mazharakhtar05/AI-Text-Detection-A-Study-on-Generalization-and-Robustness"><img src="./cards/repo-1.svg" width="49%" alt="AI-Text-Detection-A-Study-on-Generalization-and-Robustness" /></a>
-  <a href="https://github.com/mazharakhtar05/crime-analysis-ml-sql-pipeline"><img src="./cards/repo-2.svg" width="49%" alt="crime-analysis-ml-sql-pipeline" /></a>
+  <a href="https://github.com/mazharakhtar05/ai-internship-allocation-system"><img src="./cards/repo-1.svg" width="49%" alt="ai-internship-allocation-system" /></a>
+  <a href="https://github.com/mazharakhtar05/Customer_Churn_Analysis"><img src="./cards/repo-2.svg" width="49%" alt="Customer_Churn_Analysis" /></a>
 </p>
 <p align="center">
-  <a href="https://github.com/mazharakhtar05/ai-detection-robustness"><img src="./cards/repo-3.svg" width="49%" alt="ai-detection-robustness" /></a>
-  <a href="https://github.com/mazharakhtar05/ai-internship-allocation-system"><img src="./cards/repo-4.svg" width="49%" alt="ai-internship-allocation-system" /></a>
+  <a href="https://github.com/mazharakhtar05/walmart-sales-analysis-sql-python"><img src="./cards/repo-3.svg" width="49%" alt="walmart-sales-analysis-sql-python" /></a>
+  <a href="https://github.com/mazharakhtar05/Zomato-Food-Delivery-Data-Analysis-SQL-"><img src="./cards/repo-4.svg" width="49%" alt="Zomato-Food-Delivery-Data-Analysis-SQL-" /></a>
 </p>
 
 <p align="center">
