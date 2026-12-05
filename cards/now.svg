@@ -27,7 +27,7 @@
   <rect x="1" y="1" width="838" height="46" rx="12" fill="#FFFFFF" stroke="#E5E0D8" stroke-width="1.5" />
   <circle cx="24" cy="24" r="4.5" fill="#16A34A" class="live-dot" />
   <text x="38" y="28" class="mono" font-size="11" font-weight="700" fill="#6B6963">NOW SHIPPING</text>
-  <text x="142" y="28" class="mono" font-size="11.5" font-weight="700" fill="#2563EB">java-dsa-learning</text>
-  <text x="355" y="28" class="sans" font-size="12.5" fill="#141413">docs(readme): add repository structure, modul…</text>
-  <text x="820" y="28" text-anchor="end" class="mono" font-size="11" fill="#6B6963">2026-02-24</text>
+  <text x="142" y="28" class="mono" font-size="11.5" font-weight="700" fill="#2563EB">data-analytics-journey-20…</text>
+  <text x="355" y="28" class="sans" font-size="12.5" fill="#141413">Rename master_repository_readme.md to Readme.…</text>
+  <text x="820" y="28" text-anchor="end" class="mono" font-size="11" fill="#6B6963">2026-12-05</text>
 </svg>

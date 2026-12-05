@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/mazharakhtar05/java-dsa-learning">
+  <a href="https://github.com/mazharakhtar05/data-analytics-journey-2026">
     <img src="./cards/now.svg" width="100%" alt="Now Shipping — Latest Commit" />
   </a>
 </p>
