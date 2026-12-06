@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/mazharakhtar05/mazharakhtar05">
+  <a href="https://github.com/mazharakhtar05/JearsyOne">
     <img src="./cards/now.svg" width="100%" alt="Now Shipping — Latest Commit" />
   </a>
 </p>
