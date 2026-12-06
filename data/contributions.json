@@ -4,45 +4,6 @@
     {
       "contributionDays": [
         {
-          "date": "2025-11-30",
-          "contributionCount": 0,
-          "contributionLevel": "NONE"
-        },
-        {
-          "date": "2025-12-01",
-          "contributionCount": 0,
-          "contributionLevel": "NONE"
-        },
-        {
-          "date": "2025-12-02",
-          "contributionCount": 0,
-          "contributionLevel": "NONE"
-        },
-        {
-          "date": "2025-12-03",
-          "contributionCount": 0,
-          "contributionLevel": "NONE"
-        },
-        {
-          "date": "2025-12-04",
-          "contributionCount": 0,
-          "contributionLevel": "NONE"
-        },
-        {
-          "date": "2025-12-05",
-          "contributionCount": 0,
-          "contributionLevel": "NONE"
-        },
-        {
-          "date": "2025-12-06",
-          "contributionCount": 0,
-          "contributionLevel": "NONE"
-        }
-      ]
-    },
-    {
-      "contributionDays": [
-        {
           "date": "2025-12-07",
           "contributionCount": 0,
           "contributionLevel": "NONE"
@@ -2067,6 +2028,15 @@
           "contributionLevel": "FOURTH_QUARTILE"
         }
       ]
+    },
+    {
+      "contributionDays": [
+        {
+          "date": "2026-12-06",
+          "contributionCount": 0,
+          "contributionLevel": "NONE"
+        }
+      ]
     }
   ],
   "yearly": {
@@ -2120,9 +2090,9 @@
     }
   ],
   "latestCommit": {
-    "repo": "data-analytics-journey-2026",
-    "url": "https://github.com/mazharakhtar05/data-analytics-journey-2026",
-    "message": "Rename master_repository_readme.md to Readme.md",
+    "repo": "mazharakhtar05",
+    "url": "https://github.com/mazharakhtar05/mazharakhtar05",
+    "message": "chore: refresh live animated README cards",
     "date": "2026-12-05"
   }
 }
