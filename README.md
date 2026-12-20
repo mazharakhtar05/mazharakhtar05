@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/mazharakhtar05/F1_Data_Analysis_1950_2026">
+  <a href="https://github.com/mazharakhtar05/mazharakhtar05">
     <img src="./cards/now.svg" width="100%" alt="Now Shipping — Latest Commit" />
   </a>
 </p>
